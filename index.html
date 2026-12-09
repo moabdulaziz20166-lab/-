@@ -31,7 +31,7 @@
       padding: 24px;
       background: var(--ink);
       color: var(--paper);
-      overflow: hidden;
+      overflow-x: hidden;
       position: relative;
     }
 
@@ -87,7 +87,8 @@
 
     form {
       position: relative;
-      z-index: 2;
+      z-index: 5;
+      opacity: 1;
       display: flex;
       flex-direction: column;
       width: min(400px, 100%);
@@ -98,12 +99,6 @@
       border: 2px solid var(--paper);
       box-shadow: -10px 10px 0 var(--acid), -10px 10px 0 2px var(--ink);
       transform: rotate(-1.5deg);
-      animation: pop .65s cubic-bezier(.2, .9, .3, 1) both;
-    }
-
-    @keyframes pop {
-      from { opacity: 0; transform: rotate(-5deg) scale(.9) translateY(24px); }
-      to   { opacity: 1; transform: rotate(-1.5deg) scale(1) translateY(0); }
     }
 
     form::before {
